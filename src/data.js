@@ -206,6 +206,17 @@ export const certifications = [
     link: "https://res.cloudinary.com/ddn203hk8/image/upload/v1795367473/nasscom_naczdl.png",
   },
   {
+    title: "CCBP 4.0 Academy",
+    issuer: "nasscom",
+    date: "Dec 2026",
+    description:
+      "Aligned to Competency Standards developed by IT-ITeS Sector Skills Council Nasscom in collaboration with Industry and approved by Govemment.",
+    credentialId: "",
+    highlights: ["nasscom", "CCBP 4.0", "NxtWave"],
+    image: "https://res.cloudinary.com/ddn203hk8/image/upload/v1797085358/Screenshot_2026-12-12_194619_bnhq3r.png",
+    link: "https://res.cloudinary.com/ddn203hk8/image/upload/v1797085358/Screenshot_2026-12-12_194619_bnhq3r.png",
+  },
+  {
     title: "Full Stack Web Development Hybrid Training Program",
     issuer: "nasscom",
     date: "Dec 2026",
